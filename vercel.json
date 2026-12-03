@@ -2,5 +2,13 @@
   "cleanUrls": true,
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Set-Cookie", "value": "pulse_expired=1; Max-Age=0; Path=/" }
+      ]
+    }
   ]
 }
