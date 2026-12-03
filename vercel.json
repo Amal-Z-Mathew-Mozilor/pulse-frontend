@@ -7,7 +7,8 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Set-Cookie", "value": "pulse_expired=1; Max-Age=0; Path=/" }
+        { "key": "Set-Cookie", "value": "pulse_expired=1; Max-Age=0; Path=/" },
+        { "key": "Set-Cookie", "value": "pulse_expired_date=1; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Path=/" }
       ]
     }
   ]
